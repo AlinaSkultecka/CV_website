@@ -3,8 +3,8 @@ const username = "AlinaSkultecka";
 /* Only repos you WANT to show */
 const featuredRepos = [
   "DataDoc",
-  "ShopManager",
-  "Python_Interview_Coach",
+  "BlogHub_API",
+  "AuctionWeb_Fullstack",
   "QuizGameWPF"
 ];
 

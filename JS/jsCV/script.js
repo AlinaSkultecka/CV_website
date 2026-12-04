@@ -34,56 +34,233 @@ quizLinks.forEach(link => {
 const modal = document.getElementById("modal");
 const modalContent = modal.querySelector(".modal-content");
 
-// Content for each card
+// Content for each professional background card
 const modalData = {
-  education: `
-    <h3>Education</h3>
-    </br>
-    <p><strong>.NET Cloud Development (2025 aug - 2027 may)</strong><br>IT-Högskolan</p>
-    <p>Focused on C#, Databases, Web development, Agile methodology, Cloud architecture, Cloud solutions administration.</p>
 
-    <p><strong>MSc Global Health (2021 aug - 2023 jun)</strong><br>University of Gothenburg</p>
-    <p>Data analysis, epidemiology, statistics and research methods.</p>
-    
-    </br>
+    // ================================
+    // EDUCATION
+    // ================================
 
-    <h3>Courses</h3>
-    </br>
-    <p><strong>Introduction to Machine Learning</strong><br>Mälardalen University</p>
-    <p>Studied fundamentals of machine learning as well as basic concepts of data manipulation and processing, mathematics, statistics and probability insofar they are related to machine learning.</p>
+    education: `
+        <h3>Education</h3>
 
-    <p><strong>R programming</strong><br>University of Gothenburg</p>
-    <p>Mastering the programming language R. The scope of the course ranges from importing data, processing and tidying data, transforming and manipulating data, performing statistical analyses, and summarizing and visualizing the results.</p>
+        <div class="modal-entry">
+            <h4>.NET Cloud Development</h4>
+            <p><strong>IT-Högskolan</strong></p>
+            <p class="muted">Aug 2025 – May 2027 </p>
 
-    <p><strong>Introduction to Relational Databases</strong><br>Dalarna University</p>
-    <p>In this course, I learned the basic principles of SQL.</p>
-  `,
-  experience: `
-    <h3>Experience</h3>
-    </br>
-    <p><strong>Epidemiologist (2020 apr - 2021 jul)</strong><br>Centre for Disease Prevention and Control of Latvia</p>
-    <ul>
-        <li>Organised preventive and anti-epidemic measures to stop infectious disease transmission.</li>
-        <li>Contributed to achieving and keeping the Covid-19 transmission rate in Latvia the lowest in the
-        European Union (approx. 10 times lower than in average in EU) for several months in a row in
-        the early stage of pandemic.</li>
-        <li>Interviewed patients, did contact persons tracing and were giving recommendations to state
-        institutions.</li>
-        <li>Participated in emergency preparedness and response in cases of biological hazard.</li>
-    </ul>
-    <p>Working under high pressure for more than one year, I developed stress resistance and problemsolving skills. </p>
-  `,
-  tools: `
-    <h3>Skills & Tools</h3>
-    </br>
-    <ul>
-      <li><strong>Technical Proficiencies:</strong> Stata, SPSS, GitHub, MongoDB, Power BI, Azure, AWS</li>
-      <li><strong>Hard Skills:</strong> C# (.NET, WPF, EF Core), SQL, Python (PySide6, Pandas, LangGraph, PyTorch), R,
-      CSS/HTML/JS (React)</li>
-      <li><strong>Soft Skills:</strong> Leadership, Communication, Creative & Analytical Skills, Flexibility, Problem Solving</li>
-      <li><strong>Languages:</strong> English (Advanced), Swedish (Plus Intermediate), Latvian (Native), Russian (Native)</li>
-    </ul>
-  `
+            <p>
+                Focused on software development, databases,
+                cloud architecture, web development, DevOps,
+                Kubernetes, CI/CD and agile methodologies.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>Master's Degree in Global Health</h4>
+            <p><strong>University of Gothenburg</strong></p>
+            <p class="muted">Sep 2021 – Jun 2023</p>
+
+            <p>
+                Focused on epidemiology, biostatistics,
+                quantitative and qualitative research methods,
+                health economics and global health challenges.
+            </p>
+
+            <p>
+                <strong>Master's thesis:</strong>
+                The association between metabolic syndrome and
+                alcohol consumption in Sweden: Effect modification
+                by sex, smoking, physical activity, stress,
+                and women's menopause status.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>Bachelor's Degree in Public Health</h4>
+            <p><strong>Rīga Stradiņš University</strong></p>
+            <p class="muted">Sep 2016 – Jun 2020</p>
+
+            <p>
+                Focused on epidemiology, public health,
+                health statistics, environmental and occupational
+                health, healthcare organization and health promotion.
+            </p>
+        </div>
+
+
+        <h3 class="modal-section-title">University Courses</h3>
+
+        <div class="modal-entry">
+            <h4>Introduction to Python</h4>
+            <p><strong>Chalmers University of Technology</strong></p>
+            <p class="muted">Jan 2026 – Jun 2026</p>
+
+            <p>
+                Fundamentals of programming using Python.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>Introduction to Machine Learning</h4>
+            <p><strong>Mälardalen University</strong></p>
+            <p class="muted">Jan 2026 – Mar 2026</p>
+
+            <p>
+                Fundamentals of machine learning, data manipulation
+                and processing, mathematics, statistics and probability
+                applied to machine learning.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>Introduction to Relational Databases</h4>
+            <p><strong>Dalarna University</strong></p>
+            <p class="muted">Jan 2025 – Jun 2025</p>
+
+            <p>
+                Fundamentals of relational databases and SQL.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>R Programming with Examples from Health Sciences</h4>
+            <p><strong>University of Gothenburg</strong></p>
+            <p class="muted">Aug 2023 – Nov 2023</p>
+
+            <p>
+                Data importing, cleaning, transformation,
+                statistical analysis and data visualization using R.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>The Problem of Antibiotic Resistance</h4>
+            <p><strong>University of Gothenburg</strong></p>
+            <p class="muted">Jun 2023 – Aug 2023</p>
+
+            <p>
+                Theoretical foundations of antibiotic resistance
+                and its implications for public health.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>Pharmaceutical Bioinformatics</h4>
+            <p><strong>Uppsala University</strong></p>
+            <p class="muted">Jan 2023 – Mar 2023</p>
+
+            <p>
+                Introduction to bioinformatics tools and their
+                applications in pharmacology, pharmacy and
+                pharmaceutical chemistry.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>Progressive R Software Applications for Public Global Health Science</h4>
+            <p><strong>University of Freiburg</strong></p>
+            <p class="muted">2023</p>
+
+            <p>
+                Fundamentals of R programming applied to
+                public and global health research.
+            </p>
+        </div>
+
+        <div class="modal-entry">
+            <h4>Pandemics: Detection, Containment and Control</h4>
+            <p><strong>University of Freiburg</strong></p>
+            <p class="muted">Mar 2022 – May 2022</p>
+
+            <p>
+                Temporal and spatial outbreak prediction using
+                the World Health Organization's Early Warning,
+                Alert and Response System (EWARS).
+            </p>
+        </div>
+    `,
+
+
+    // ================================
+    // PROFESSIONAL EXPERIENCE
+    // ================================
+
+    experience: `
+        <h3>Professional Experience</h3>
+
+        <div class="modal-entry">
+
+            <h4>Data Scientist & Data Engineer Intern</h4>
+            <p><strong>Göteborgs Spårvägar AB</strong></p>
+            <p class="muted">Oct 2026 – Present</p>
+            <p class="muted">Gothenburg, Sweden</p>
+
+            <ul>
+                <li>
+                    Developing a predictive maintenance model
+                    using Python and R to forecast tram door
+                    failures based on industrial telemetry
+                    and maintenance data.
+                </li>
+
+                <li>
+                    Processing and transforming complex raw
+                    datasets through data aggregation,
+                    exploratory data analysis and feature engineering.
+                </li>
+
+                <li>
+                    Containerized a web application using Podman
+                    and deployed it to OpenShift using Helm.
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="modal-entry">
+
+            <h4>Epidemiologist</h4>
+            <p>
+                <strong>
+                    Centre for Disease Prevention and Control of Latvia
+                </strong>
+            </p>
+
+            <p class="muted">Sep 2020 – Jul 2021</p>
+            <p class="muted">Riga, Latvia</p>
+
+            <ul>
+                <li>
+                    Organized preventive and epidemiological
+                    measures to control infectious disease transmission.
+                </li>
+
+                <li>
+                    Contributed to national COVID-19 prevention
+                    and containment efforts during the early
+                    stages of the pandemic.
+                </li>
+
+                <li>
+                    Conducted patient interviews and contact tracing,
+                    and provided recommendations to government institutions.
+                </li>
+
+                <li>
+                    Participated in emergency preparedness
+                    and response to biological hazards.
+                </li>
+            </ul>
+
+            <p>
+                Working in a high-pressure environment strengthened
+                my analytical thinking, decision-making and
+                problem-solving abilities.
+            </p>
+
+        </div>
+    `
 };
 
 // Open modal when clicking a card
