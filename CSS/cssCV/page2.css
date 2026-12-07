@@ -403,6 +403,39 @@
     margin: 0;
 }
 
+/* ========== ACHIEVEMENTS ========== */
+
+.achievements {
+    margin-top: 24px;
+}
+
+.achievements h4 {
+    margin-bottom: 15px;
+}
+
+.achievement-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.achievement-icon {
+    font-size: 32px;
+    color: #b58b42;
+    flex-shrink: 0;
+}
+
+.achievement-info h5 {
+    font-size: 15px;
+    margin: 0 0 5px;
+}
+
+.achievement-info p {
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.5;
+}
+
 
 /* ========== RESPONSIVE: TABLETS ========== */
 
